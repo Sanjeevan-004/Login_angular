@@ -37,8 +37,8 @@ export class Signup {
     ).subscribe({
       next: (res) => {
         alert(res);
-        this.message = res;
-          this.router.navigate(['/login']);
+        
+          this.router.navigate(['/']);
       },
       error: () => {
         alert('Registration Failed!');
