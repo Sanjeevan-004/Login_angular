@@ -27,7 +27,7 @@ export class Signup {
     }
     
     this.http.post(
-      'http://localhost:8080/api/users/register',
+      'https://spring-boot-login-3yiy.onrender.com/api/users/register',
       {
        
         email: this.email,
